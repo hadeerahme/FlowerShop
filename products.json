@@ -1,0 +1,71 @@
+{
+    "recentProducts": [
+      {
+        "id": 1,
+        "title": "Flower Pot",
+        "image": "images/p7.png",
+        "price": 20,
+        "oldPrice": 40,
+        "tag": "New"
+      },
+      {
+        "id": 2,
+        "title": "Flower Pot",
+        "image": "images/p8.png",
+        "price": 20,
+        "oldPrice": 40,
+        "tag": "New"
+      },
+      {
+        "id": 3,
+        "title": "Flower Pot",
+        "image": "images/p9.png",
+        "price": 20,
+        "oldPrice": 40,
+        "tag": "New"
+      },
+      {
+        "id": 4,
+        "title": "Flower Pot",
+        "image": "images/p10.png",
+        "price": 20,
+        "oldPrice": 40,
+        "tag": "New"
+      }
+    ],
+    "plants": [
+      {
+        "id": 5,
+        "title": "Flower Pot",
+        "image": "images/pl1.webp",
+        "price": 20,
+        "oldPrice": 40,
+        "tag": "New"
+      },
+      {
+        "id": 6,
+        "title": "Flower Pot",
+        "image": "images/pl2.webp",
+        "price": 20,
+        "oldPrice": 40,
+        "tag": "New"
+      },
+      {
+        "id": 7,
+        "title": "Flower Pot",
+        "image": "images/pl3.webp",
+        "price": 20,
+        "oldPrice": 40,
+        "tag": "New"
+      },
+      {
+        "id": 8,
+        "title": "Flower Pot",
+        "image": "images/pl4.webp",
+        "price": 20,
+        "oldPrice": 40,
+        "tag": "New"
+      }
+    ]
+  }
+  
